@@ -44,39 +44,43 @@ A fast, lightweight and complete app for a secure, unrestricted connection — w
 
 > **Enjoy using a VPN with the most distinctive user interface**
 
+<div align="center">
+
 #### 👑 What's new in 1.0.5
 
-- ⚜️ Added the **sing-box** core
-- ⚜️ Added the **Mieru** protocol
-- ⚜️ Added the **SSTP** protocol
-- ⚜️ Added an **ad blocker**
-- ⚜️ **OpenVPN** core updated to **3.11.8**
-- ⚜️ Better compatibility with OpenVPN configs
-- ⚜️ Ping test speed increased by 30%
-- ⚜️ Added **Proxy Chain** — a dedicated proxy chain that combines different kinds of configs
-- ⚜️ **DNS** settings split into their own section
-- ⚜️ Redesigned side menu
-- ⚜️ Backup & restore moved to the Other Settings section
-- ⚜️ Rename a group in the config list with a long-press on the group name
-- ⚜️ Turn the VPN on/off from the config list (tap the three-dot / More option in the list)
-- ⚜️ Changes in the About Us section
-- ⚜️ Redesigned the **QR Code** config import flow
-- ⚜️ Fixed several different reported bugs
-- ⚜️ Improved pop-up UI and the **Warp** protocol section
+⚜️ Added the **sing-box** core<br>
+⚜️ Added the **Mieru** protocol<br>
+⚜️ Added the **SSTP** protocol<br>
+⚜️ Added an **ad blocker**<br>
+⚜️ **OpenVPN** core updated to **3.11.8**<br>
+⚜️ Better compatibility with OpenVPN configs<br>
+⚜️ Ping test speed increased by 30%<br>
+⚜️ Added **Proxy Chain** — a dedicated proxy chain that combines different kinds of configs<br>
+⚜️ **DNS** settings split into their own section<br>
+⚜️ Redesigned side menu<br>
+⚜️ Backup & restore moved to the Other Settings section<br>
+⚜️ Rename a group in the config list with a long-press on the group name<br>
+⚜️ Turn the VPN on/off from the config list (tap the three-dot / More option in the list)<br>
+⚜️ Changes in the About Us section<br>
+⚜️ Redesigned the **QR Code** config import flow<br>
+⚜️ Fixed several different reported bugs<br>
+⚜️ Improved pop-up UI and the **Warp** protocol section<br>
 
 **💛 sing-box core features:**
 
-- ✔️ Supported protocols: `AnyTLS` · `Snell` · `ShadowTLS` · `TUIC` · `Hysteria v1` · `NaiveProxy`
-- ✔️ Other sing-box features: sing-box subscription support, `pbf` file support, every sing-box protocol usable from Proxy Chain and Proxy Only, per-app settings, and the ad blocker
+✔️ Supported protocols: `AnyTLS` · `Snell` · `ShadowTLS` · `TUIC` · `Hysteria v1` · `NaiveProxy`<br>
+✔️ Other sing-box features: sing-box subscription support, `pbf` file support, every sing-box protocol usable from Proxy Chain and Proxy Only, per-app settings, and the ad blocker<br>
 
 **💛 Proxy Chain features:**
 
-- ✔️ Every protocol works in the proxy chain except AmneziaWG, OpenVPN and Mieru
-- ✔️ Revive blocked (filtered) configs and change a config's IP
+✔️ Every protocol works in the proxy chain except AmneziaWG, OpenVPN and Mieru<br>
+✔️ Revive blocked (filtered) configs and change a config's IP<br>
 
 **💛 Ad blocker:** works with all protocols and can be turned on/off from the side menu.
 
-- ✅ Plus 20+ smaller changes and general improvements across the app
+✅ Plus 20+ smaller changes and general improvements across the app<br>
+
+</div>
 
 #### ⬇️ Download
 
@@ -122,39 +126,43 @@ APK builds for version **1.0.5** are published under [Releases](https://github.c
 
 > **لذت استفاده از VPN با متفاوت‌ترین رابط کاربری**
 
+<div align="center">
+
 #### 👑 تغییرات نسخه 1.0.5
 
-- ⚜️ اضافه شدن هسته **Sing-box**
-- ⚜️ اضافه شدن پروتکل **Mieru**
-- ⚜️ اضافه شدن پروتکل **SSTP**
-- ⚜️ اضافه شدن **ادبلاکر**
-- ⚜️ اپدیت هسته **OpenVPN** به نسخه **3.11.8**
-- ⚜️ سازگاری بیشتر با کانفیگ‌های OpenVPN
-- ⚜️ افزایش ۳۰ درصدی سرعت تست پینگ
-- ⚜️ اضافه شدن **Proxy Chain** یا همان زنجیر پروکسی اختصاصی (ترکیب انواع کانفیگ‌ها با هم)
-- ⚜️ جداسازی بخش تنظیمات **DNS**
-- ⚜️ بهبود طراحی منوی کناری
-- ⚜️ انتقال بخش بکاپ و بازگردانی به بخش سایر تنظیمات
-- ⚜️ امکان ویرایش اسم گروه در لیست کانفیگ‌ها با لمس طولانی روی اسم گروه
-- ⚜️ امکان خاموش و روشن کردن VPN در لیست کانفیگ‌ها (روی گزینه ۳ نقطه یا More کلیک کنید)
-- ⚜️ تغییراتی در بخش درباره ما
-- ⚜️ بازطراحی بخش افزودن کانفیگ توسط **QR Code**
-- ⚜️ رفع چندین باگ مختلف و گزارش‌شده
-- ⚜️ بهبود UI پاپ‌اپ‌ها و بخش افزودن پروتکل **Warp**
+⚜️ اضافه شدن هسته **Sing-box**<br>
+⚜️ اضافه شدن پروتکل **Mieru**<br>
+⚜️ اضافه شدن پروتکل **SSTP**<br>
+⚜️ اضافه شدن **ادبلاکر**<br>
+⚜️ اپدیت هسته **OpenVPN** به نسخه **3.11.8**<br>
+⚜️ سازگاری بیشتر با کانفیگ‌های OpenVPN<br>
+⚜️ افزایش ۳۰ درصدی سرعت تست پینگ<br>
+⚜️ اضافه شدن **Proxy Chain** یا همان زنجیر پروکسی اختصاصی (ترکیب انواع کانفیگ‌ها با هم)<br>
+⚜️ جداسازی بخش تنظیمات **DNS**<br>
+⚜️ بهبود طراحی منوی کناری<br>
+⚜️ انتقال بخش بکاپ و بازگردانی به بخش سایر تنظیمات<br>
+⚜️ امکان ویرایش اسم گروه در لیست کانفیگ‌ها با لمس طولانی روی اسم گروه<br>
+⚜️ امکان خاموش و روشن کردن VPN در لیست کانفیگ‌ها (روی گزینه ۳ نقطه یا More کلیک کنید)<br>
+⚜️ تغییراتی در بخش درباره ما<br>
+⚜️ بازطراحی بخش افزودن کانفیگ توسط **QR Code**<br>
+⚜️ رفع چندین باگ مختلف و گزارش‌شده<br>
+⚜️ بهبود UI پاپ‌اپ‌ها و بخش افزودن پروتکل **Warp**<br>
 
 **💛 قابلیت‌های هسته Sing-box:**
 
-- ✔️ پروتکل‌های پشتیبانی‌شده: `AnyTLS` · `Snell` · `ShadowTLS` · `TUIC` · `Hysteria v1` · `NaiveProxy`
-- ✔️ سایر قابلیت‌ها: پشتیبانی از سابسکریبشن سینگ‌باکس، پشتیبانی از فایل `pbf`، پشتیبانی همه پروتکل‌های سینگ‌باکس از بخش ProxyChain و Proxy Only، تنظیمات به تفکیک برنامه، و ادبلاکر
+✔️ پروتکل‌های پشتیبانی‌شده: `AnyTLS` · `Snell` · `ShadowTLS` · `TUIC` · `Hysteria v1` · `NaiveProxy`<br>
+✔️ سایر قابلیت‌ها: پشتیبانی از سابسکریبشن سینگ‌باکس، پشتیبانی از فایل `pbf`، پشتیبانی همه پروتکل‌های سینگ‌باکس از بخش ProxyChain و Proxy Only، تنظیمات به تفکیک برنامه، و ادبلاکر<br>
 
 **💛 قابلیت‌های بخش ProxyChain:**
 
-- ✔️ پشتیبانی تمامیه پروتکل‌ها از پروکسی‌چین، به‌جز پروتکل‌های AmneziaWG و OpenVPN و Mieru
-- ✔️ امکان زنده کردن کانفیگ‌های فیلترشده و امکان تغییر آیپی کانفیگ‌ها
+✔️ پشتیبانی تمامیه پروتکل‌ها از پروکسی‌چین، به‌جز پروتکل‌های AmneziaWG و OpenVPN و Mieru<br>
+✔️ امکان زنده کردن کانفیگ‌های فیلترشده و امکان تغییر آیپی کانفیگ‌ها<br>
 
 **💛 ادبلاکر:** از همه پروتکل‌ها پشتیبانی می‌کند و از منوی کناری قابل خاموش و روشن کردن است.
 
-- ✅ و بیش از ۲۰ عدد تغییرات جزئی و بهبود کلی در بخش‌های مختلف
+✅ و بیش از ۲۰ عدد تغییرات جزئی و بهبود کلی در بخش‌های مختلف<br>
+
+</div>
 
 #### ⬇️ دانلود
 
@@ -200,39 +208,43 @@ APK builds for version **1.0.5** are published under [Releases](https://github.c
 
 > **Наслаждайтесь VPN с самым необычным интерфейсом**
 
+<div align="center">
+
 #### 👑 Что нового в 1.0.5
 
-- ⚜️ Добавлено ядро **sing-box**
-- ⚜️ Добавлен протокол **Mieru**
-- ⚜️ Добавлен протокол **SSTP**
-- ⚜️ Добавлен **блокировщик рекламы**
-- ⚜️ Ядро **OpenVPN** обновлено до версии **3.11.8**
-- ⚜️ Улучшена совместимость с конфигами OpenVPN
-- ⚜️ Скорость проверки пинга увеличена на 30%
-- ⚜️ Добавлена **Proxy Chain** — собственная цепочка прокси, объединяющая разные типы конфигов
-- ⚜️ Настройки **DNS** вынесены в отдельный раздел
-- ⚜️ Улучшен дизайн бокового меню
-- ⚜️ Резервное копирование и восстановление перенесены в раздел «Прочие настройки»
-- ⚜️ Переименование группы в списке конфигов долгим нажатием на её название
-- ⚜️ Включение и отключение VPN прямо из списка конфигов (нажмите «три точки» / More в списке)
-- ⚜️ Изменения в разделе «О нас»
-- ⚜️ Переработан раздел добавления конфига по **QR-коду**
-- ⚜️ Исправлено несколько разных ошибок, о которых сообщали пользователи
-- ⚜️ Улучшен интерфейс всплывающих окон и раздела добавления протокола **Warp**
+⚜️ Добавлено ядро **sing-box**<br>
+⚜️ Добавлен протокол **Mieru**<br>
+⚜️ Добавлен протокол **SSTP**<br>
+⚜️ Добавлен **блокировщик рекламы**<br>
+⚜️ Ядро **OpenVPN** обновлено до версии **3.11.8**<br>
+⚜️ Улучшена совместимость с конфигами OpenVPN<br>
+⚜️ Скорость проверки пинга увеличена на 30%<br>
+⚜️ Добавлена **Proxy Chain** — собственная цепочка прокси, объединяющая разные типы конфигов<br>
+⚜️ Настройки **DNS** вынесены в отдельный раздел<br>
+⚜️ Улучшен дизайн бокового меню<br>
+⚜️ Резервное копирование и восстановление перенесены в раздел «Прочие настройки»<br>
+⚜️ Переименование группы в списке конфигов долгим нажатием на её название<br>
+⚜️ Включение и отключение VPN прямо из списка конфигов (нажмите «три точки» / More в списке)<br>
+⚜️ Изменения в разделе «О нас»<br>
+⚜️ Переработан раздел добавления конфига по **QR-коду**<br>
+⚜️ Исправлено несколько разных ошибок, о которых сообщали пользователи<br>
+⚜️ Улучшен интерфейс всплывающих окон и раздела добавления протокола **Warp**<br>
 
 **💛 Возможности ядра sing-box:**
 
-- ✔️ Поддерживаемые протоколы: `AnyTLS` · `Snell` · `ShadowTLS` · `TUIC` · `Hysteria v1` · `NaiveProxy`
-- ✔️ Прочее для sing-box: поддержка подписок sing-box, поддержка файлов `pbf`, все протоколы sing-box доступны в Proxy Chain и Proxy Only, настройки для отдельных приложений и блокировщик рекламы
+✔️ Поддерживаемые протоколы: `AnyTLS` · `Snell` · `ShadowTLS` · `TUIC` · `Hysteria v1` · `NaiveProxy`<br>
+✔️ Прочее для sing-box: поддержка подписок sing-box, поддержка файлов `pbf`, все протоколы sing-box доступны в Proxy Chain и Proxy Only, настройки для отдельных приложений и блокировщик рекламы<br>
 
 **💛 Возможности Proxy Chain:**
 
-- ✔️ Цепочка прокси поддерживает все протоколы, кроме AmneziaWG, OpenVPN и Mieru
-- ✔️ Оживление заблокированных конфигов и смена IP у конфигов
+✔️ Цепочка прокси поддерживает все протоколы, кроме AmneziaWG, OpenVPN и Mieru<br>
+✔️ Оживление заблокированных конфигов и смена IP у конфигов<br>
 
 **💛 Блокировщик рекламы:** работает со всеми протоколами и включается из бокового меню.
 
-- ✅ А также более 20 мелких изменений и общих улучшений в разных разделах
+✅ А также более 20 мелких изменений и общих улучшений в разных разделах<br>
+
+</div>
 
 #### ⬇️ Скачать
 
@@ -278,39 +290,43 @@ APK-сборки версии **1.0.5** публикуются в разделе
 
 > **用最独特的界面，享受 VPN 的乐趣**
 
+<div align="center">
+
 #### 👑 1.0.5 更新内容
 
-- ⚜️ 新增 **sing-box** 核心
-- ⚜️ 新增 **Mieru** 协议
-- ⚜️ 新增 **SSTP** 协议
-- ⚜️ 新增**广告拦截**功能
-- ⚜️ **OpenVPN** 核心升级至 **3.11.8**
-- ⚜️ 提升与 OpenVPN 配置的兼容性
-- ⚜️ 延迟测试速度提升 30%
-- ⚜️ 新增 **Proxy Chain**（专属代理链，可将不同类型的配置组合使用）
-- ⚜️ **DNS** 设置独立为单独板块
-- ⚜️ 侧边菜单设计优化
-- ⚜️ 备份与恢复移至「其他设置」
-- ⚜️ 长按分组名称即可在配置列表中重命名分组
-- ⚜️ 可在配置列表中开启/关闭 VPN（点击列表中的三点 / More 选项）
-- ⚜️ 「关于我们」板块调整
-- ⚜️ 通过 **二维码** 添加配置的界面重新设计
-- ⚜️ 修复多个不同类型的已反馈问题
-- ⚜️ 优化弹窗界面与 **Warp** 协议添加板块
+⚜️ 新增 **sing-box** 核心<br>
+⚜️ 新增 **Mieru** 协议<br>
+⚜️ 新增 **SSTP** 协议<br>
+⚜️ 新增**广告拦截**功能<br>
+⚜️ **OpenVPN** 核心升级至 **3.11.8**<br>
+⚜️ 提升与 OpenVPN 配置的兼容性<br>
+⚜️ 延迟测试速度提升 30%<br>
+⚜️ 新增 **Proxy Chain**（专属代理链，可将不同类型的配置组合使用）<br>
+⚜️ **DNS** 设置独立为单独板块<br>
+⚜️ 侧边菜单设计优化<br>
+⚜️ 备份与恢复移至「其他设置」<br>
+⚜️ 长按分组名称即可在配置列表中重命名分组<br>
+⚜️ 可在配置列表中开启/关闭 VPN（点击列表中的三点 / More 选项）<br>
+⚜️ 「关于我们」板块调整<br>
+⚜️ 通过 **二维码** 添加配置的界面重新设计<br>
+⚜️ 修复多个不同类型的已反馈问题<br>
+⚜️ 优化弹窗界面与 **Warp** 协议添加板块<br>
 
 **💛 sing-box 核心功能：**
 
-- ✔️ 支持的协议：`AnyTLS` · `Snell` · `ShadowTLS` · `TUIC` · `Hysteria v1` · `NaiveProxy`
-- ✔️ sing-box 其他功能：支持 sing-box 订阅、支持 `pbf` 文件、Proxy Chain 与 Proxy Only 中支持全部 sing-box 协议、按应用分别设置，以及广告拦截
+✔️ 支持的协议：`AnyTLS` · `Snell` · `ShadowTLS` · `TUIC` · `Hysteria v1` · `NaiveProxy`<br>
+✔️ sing-box 其他功能：支持 sing-box 订阅、支持 `pbf` 文件、Proxy Chain 与 Proxy Only 中支持全部 sing-box 协议、按应用分别设置，以及广告拦截<br>
 
 **💛 Proxy Chain 功能：**
 
-- ✔️ 除 AmneziaWG、OpenVPN 与 Mieru 外，代理链支持所有协议
-- ✔️ 可复活被封锁的配置，并可修改配置的 IP
+✔️ 除 AmneziaWG、OpenVPN 与 Mieru 外，代理链支持所有协议<br>
+✔️ 可复活被封锁的配置，并可修改配置的 IP<br>
 
 **💛 广告拦截：** 支持所有协议，并可从侧边菜单开关。
 
-- ✅ 另有 20 多项细节调整与整体优化
+✅ 另有 20 多项细节调整与整体优化<br>
+
+</div>
 
 #### ⬇️ 下载
 
