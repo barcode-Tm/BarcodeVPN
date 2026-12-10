@@ -193,7 +193,7 @@ Barcode VPN **1.0.5** 版本 — 内置 Xray 与 sing-box 核心，支持 Amnezi
 <div align="center">
 
 | File | Architecture | Best for | Size |
-| --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: |
 | [`BarcodeVpn_1.0.5_arm64-v8a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_arm64-v8a.apk) | arm64-v8a | Most recent phones (64-bit) | 73.3 MB |
 | [`BarcodeVpn_1.0.5_armeabi-v7a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_armeabi-v7a.apk) | armeabi-v7a | Older phones (32-bit) | 67.3 MB |
 | [`BarcodeVpn_1.0.5_universal.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_universal.apk) | universal | Any device | 199.8 MB |
