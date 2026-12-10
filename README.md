@@ -1,12 +1,8 @@
-<div align="left">
-
-[English](#english) | [فارسی](#فارسی) | [Русский](#русский) | [中文](#中文)
-
-</div>
-
 <div align="center">
 
 <img src="assets/banner.png" alt="Barcode VPN" width="860">
+
+[English](#english) | [فارسی](#فارسی) | [Русский](#русский) | [中文](#中文)
 
 # Barcode VPN
 
