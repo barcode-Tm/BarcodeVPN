@@ -46,7 +46,7 @@
 
 #### ⬇️ دانلود
 
-فایل‌های نصب (APK) نسخه **1.0.5** در بخش [Releases](../../releases) قرار می‌گیرند:
+فایل‌های نصب (APK) نسخه **1.0.5** در بخش [Releases](https://github.com/barcode-Tm/BarcodeVPN/releases/latest) قرار می‌گیرند:
 
 | فایل | مناسب برای |
 | --- | --- |
@@ -90,7 +90,7 @@ A fast, lightweight and complete app for a secure, unrestricted connection — w
 
 #### ⬇️ Download
 
-APK builds for version **1.0.5** are published under [Releases](../../releases):
+APK builds for version **1.0.5** are published under [Releases](https://github.com/barcode-Tm/BarcodeVPN/releases/latest):
 
 | File | Best for |
 | --- | --- |
@@ -134,7 +134,7 @@ APK builds for version **1.0.5** are published under [Releases](../../releases):
 
 #### ⬇️ Скачать
 
-APK-сборки версии **1.0.5** публикуются в разделе [Releases](../../releases):
+APK-сборки версии **1.0.5** публикуются в разделе [Releases](https://github.com/barcode-Tm/BarcodeVPN/releases/latest):
 
 | Файл | Для чего |
 | --- | --- |
@@ -178,7 +178,7 @@ APK-сборки версии **1.0.5** публикуются в разделе
 
 #### ⬇️ 下载
 
-版本 **1.0.5** 的 APK 安装包发布于 [Releases](../../releases) 页面：
+版本 **1.0.5** 的 APK 安装包发布于 [Releases](https://github.com/barcode-Tm/BarcodeVPN/releases/latest) 页面：
 
 | 文件 | 适用设备 |
 | --- | --- |
