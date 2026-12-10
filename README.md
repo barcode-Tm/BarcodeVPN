@@ -1,6 +1,6 @@
 <div align="left">
 
-[English](#english) · [فارسی](#فارسی) · [Русский](#русский) · [中文](#中文)
+[English](#english) | [فارسی](#فارسی) | [Русский](#русский) | [中文](#中文)
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ## 🇬🇧 English
 
-### Barcode VPN — a VPN experience unlike any other
+### Barcode VPN — an Android client that runs many different protocols
 
 A fast, lightweight and complete app for a secure, unrestricted connection — with the most distinctive interface you have seen so far.
 
@@ -98,7 +98,7 @@ APK builds for version **1.0.5** are published under [Releases](https://github.c
 
 ## 🇮🇷 فارسی
 
-### Barcode VPN — تجربه‌ای متفاوت از یک VPN
+### Barcode VPN — کلاینت اندرویدی اجراکننده پروتکل‌های مختلف
 
 نرم‌افزاری سریع، سبک و کامل برای اتصال امن و بدون محدودیت، با متفاوت‌ترین رابط کاربری که تا امروز دیده‌اید.
 
@@ -176,7 +176,7 @@ APK builds for version **1.0.5** are published under [Releases](https://github.c
 
 ## 🇷🇺 Русский
 
-### Barcode VPN — VPN-опыт, не похожий ни на что другое
+### Barcode VPN — Android-клиент, работающий с множеством различных протоколов
 
 Быстрое, лёгкое и полнофункциональное приложение для безопасного соединения без ограничений — с самым необычным интерфейсом, который вы видели.
 
@@ -254,7 +254,7 @@ APK-сборки версии **1.0.5** публикуются в разделе
 
 ## 🇨🇳 中文
 
-### Barcode VPN — 与众不同的 VPN 体验
+### Barcode VPN — 支持多种协议的 Android 客户端
 
 一款快速、轻量、功能完整的应用，带来安全、无限制的连接，并拥有你见过最独特的界面。
 
