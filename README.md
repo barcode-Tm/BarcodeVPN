@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Barcode VPN" width="860">
+<img src="assets/logo.png" alt="Barcode VPN" width="300">
 
 # Barcode VPN
 
