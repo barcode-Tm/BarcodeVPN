@@ -1,3 +1,9 @@
+<div align="left">
+
+[English](#english) · [فارسی](#فارسی) · [Русский](#русский) · [中文](#中文)
+
+</div>
+
 <div align="center">
 
 <img src="assets/banner.png" alt="Barcode VPN" width="860">
@@ -5,8 +11,6 @@
 # Barcode VPN
 
 **Version 1.0.5 · Powered by [Barcode_Tm](https://github.com/barcode-Tm)**
-
-[English](#english) · [فارسی](#فارسی) · [Русский](#русский) · [中文](#中文)
 
 </div>
 
