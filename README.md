@@ -8,7 +8,7 @@
 
 **Version 1.0.5 · Powered by [Barcode_Tm](https://github.com/barcode-Tm)**
 
-<img src="assets/screenshot-1.jpg" width="23%" alt="Barcode VPN screenshot 1"> <img src="assets/screenshot-2.jpg" width="23%" alt="Barcode VPN screenshot 2"> <img src="assets/screenshot-3.jpg" width="23%" alt="Barcode VPN screenshot 3"> <img src="assets/screenshot-4.jpg" width="23%" alt="Barcode VPN screenshot 4">
+<img src="assets/screenshot-01.jpg" width="23%" alt="Barcode VPN screenshot 1"> <img src="assets/screenshot-02.jpg" width="23%" alt="Barcode VPN screenshot 2"> <img src="assets/screenshot-03.jpg" width="23%" alt="Barcode VPN screenshot 3"> <img src="assets/screenshot-04.jpg" width="23%" alt="Barcode VPN screenshot 4">
 
 </div>
 
