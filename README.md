@@ -40,6 +40,8 @@ A fast, lightweight and complete app for a secure, unrestricted connection — w
 - ✅ Support for every protocol of the **sing-box** core
 - ✅ Support for **AmneziaWG** and **WireGuard**
 - ✅ Support for **Warp**, **SSTP** and **Mieru**
+- ✅ Support for the **OpenVPN** protocol
+- ✅ Advanced ad blocker
 - ✅ Fastest-config detection with automatic connection
 - ✅ Two map styles to show config locations
 - ✅ Improved adding, pinging and updating of subscriptions
@@ -48,11 +50,12 @@ A fast, lightweight and complete app for a secure, unrestricted connection — w
 - ✅ More than 200 real country flags and maps
 - ✅ The best icon pack for every section
 - ✅ Theming, colour change and font-size control
-- ✅ **Xray-Core 26.9.9** and **AmneziaWG 3.1.2** support
 - ✅ Custom animations in every part of the app
 - ✅ Copy a config in locked (protected) form
-- ✅ Real-time data usage display — even better than **Npv Tunnel**
+- ✅ Real-time data usage display
 - ✅ Clear the app data from inside the app
+- ✅ A network tool for testing websites
+- ✅ An advanced proxy chain that combines different kinds of configs
 - ✅ A dedicated section for when the internet is disrupted or down
 - ✅ And **100+ features**, large and small, with attention to the smallest details...
 
@@ -105,6 +108,8 @@ APK builds for version **1.0.5** are published under [Releases](https://github.c
 - ✅ پشتیبانی از تمامیه پروتکل‌های هسته **sing-box**
 - ✅ پشتیبانی از پروتکل **AmneziaWG** و **WireGuard**
 - ✅ پشتیبانی از پروتکل **وارپ (Warp)**، **SSTP** و **Mieru**
+- ✅ پشتیبانی از پروتکل **OpenVPN**
+- ✅ ادبلاکر پیشرفته
 - ✅ قابلیت پیدا کردن سریع‌ترین کانفیگ و اتصال خودکار
 - ✅ دو نوع مپ برای نمایش دادن لوکیشن کانفیگ
 - ✅ بهبود اد کردن، پینگ گرفتن و آپدیت کردن سابسکریبشن‌ها
@@ -113,11 +118,12 @@ APK builds for version **1.0.5** are published under [Releases](https://github.c
 - ✅ استفاده از بیش از ۲۰۰ عدد پرچم و نقشه واقعی کشورها
 - ✅ استفاده از بهترین آیکون‌پک برای تمامیه بخش‌ها
 - ✅ تم‌بندی، تغییر رنگ و تغییر سایز فونت
-- ✅ پشتیبانی از هسته **Xray-Core 26.9.9** و **AmneziaWG 3.1.2**
 - ✅ استفاده از انیمیشن‌های اختصاصی در تمامیه بخش‌ها
 - ✅ قابلیت کپی کانفیگ به صورت قفل‌شده
-- ✅ نمایش مصرف حجم لحظه‌ای دیتا، حتی بهتر از **Npv Tunnel**
+- ✅ نمایش مصرف حجم لحظه‌ای دیتا
 - ✅ قابلیت کلییر (پاک‌سازی) دیتای برنامه داخل خود برنامه
+- ✅ قابلیت ابزار شبکه برای تست سایت‌ها
+- ✅ قابلیت زنجیر پروکسی پیشرفته برای ترکیب انواع کانفیگ
 - ✅ یک بخش اختصاصی برای زمانی که اینترنت دچار اختلال یا قطعی شده
 - ✅ و بیش از **۱۰۰ عدد قابلیت** ریز و درشت با توجه به جزئی‌ترین بخش‌های این نرم‌افزار...
 
@@ -171,6 +177,8 @@ APK builds for version **1.0.5** are published under [Releases](https://github.c
 - ✅ Поддержка всех протоколов ядра **sing-box**
 - ✅ Поддержка **AmneziaWG** и **WireGuard**
 - ✅ Поддержка **Warp**, **SSTP** и **Mieru**
+- ✅ Поддержка протокола **OpenVPN**
+- ✅ Продвинутый блокировщик рекламы
 - ✅ Поиск самого быстрого конфига и автоматическое подключение
 - ✅ Два вида карты для отображения расположения конфигов
 - ✅ Улучшенное добавление, проверка пинга и обновление подписок
@@ -179,11 +187,12 @@ APK builds for version **1.0.5** are published under [Releases](https://github.c
 - ✅ Более 200 реальных флагов и карт стран
 - ✅ Лучший набор иконок для всех разделов
 - ✅ Темы, изменение цвета и размера шрифта
-- ✅ Поддержка **Xray-Core 26.9.9** и **AmneziaWG 3.1.2**
 - ✅ Собственные анимации во всех разделах
 - ✅ Копирование конфига в защищённом виде
-- ✅ Расход трафика в реальном времени — даже лучше, чем в **Npv Tunnel**
+- ✅ Расход трафика в реальном времени
 - ✅ Очистка данных приложения прямо в приложении
+- ✅ Сетевой инструмент для проверки сайтов
+- ✅ Продвинутая цепочка прокси для объединения разных типов конфигов
 - ✅ Отдельный раздел на случай сбоев или перебоев интернета
 - ✅ И более **100 функций** — больших и малых, с вниманием к мельчайшим деталям...
 
@@ -233,8 +242,10 @@ APK-сборки версии **1.0.5** публикуются в разделе
 
 - ✅ 全面支持 **Xray** 核心的全部协议
 - ✅ 全面支持 **sing-box** 核心的全部协议
-- ✅ 支持 **AmneziaWG** 与 **WireGuard** 协议
-- ✅ 支持 **Warp**、**SSTP** 与 **Mieru** 协议
+- ✅ 支持 **AmneziaWG** 与 **WireGuard**
+- ✅ 支持 **Warp**、**SSTP** 与 **Mieru**
+- ✅ 支持 **OpenVPN** 协议
+- ✅ 高级广告拦截
 - ✅ 快速查找最快节点并自动连接
 - ✅ 两种地图样式显示节点位置
 - ✅ 优化订阅的添加、延迟测试与更新
@@ -243,13 +254,14 @@ APK-сборки версии **1.0.5** публикуются в разделе
 - ✅ 内置 200 多个真实国家旗帜与地图
 - ✅ 各界面均采用最佳图标包
 - ✅ 主题配色切换与字体大小调整
-- ✅ 支持 **Xray-Core 26.9.9** 与 **AmneziaWG 3.1.2**
 - ✅ 全界面专属动画效果
 - ✅ 以锁定（加密）方式复制配置
-- ✅ 实时流量显示，体验甚至优于 **Npv Tunnel**
+- ✅ 实时流量显示
 - ✅ 可在应用内直接清除应用数据
+- ✅ 内置网站测试网络工具
+- ✅ 高级代理链，可组合多种类型的配置
 - ✅ 网络出现异常或中断时的专属模块
-- ✅ 以及 **100 多项**大大小小的功能，细节之处也用心打磨……
+- ✅ 以及 **100 多项** 大大小小的功能，细节之处也用心打磨……
 
 > **用最独特的界面，享受 VPN 的乐趣**
 
