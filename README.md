@@ -6,7 +6,7 @@
 
 # Barcode VPN
 
-**Version 1.0.5 · Powered by [Barcode_Tm](https://github.com/barcode-Tm)**
+**Version 1.0.6 · Powered by [Barcode_Tm](https://github.com/barcode-Tm)**
 
 <img src="assets/screenshot-01.jpg" width="23%" alt="Barcode VPN screenshot 1"> <img src="assets/screenshot-02.jpg" width="23%" alt="Barcode VPN screenshot 2"> <img src="assets/screenshot-03.jpg" width="23%" alt="Barcode VPN screenshot 3"> <img src="assets/screenshot-04.jpg" width="23%" alt="Barcode VPN screenshot 4">
 
@@ -67,15 +67,15 @@ A fast, lightweight and complete app for a secure, unrestricted connection — w
 
 </div>
 
-APK builds for version **1.0.5** are published under [Releases](https://github.com/barcode-Tm/BarcodeVPN/releases/latest). Click a file name to start the download directly:
+APK builds for version **1.0.6** are published under [Releases](https://github.com/barcode-Tm/BarcodeVPN/releases/latest). Click a file name to start the download directly:
 
 <div align="center">
 
 | File | Best for |
 | :---: | :---: |
-| [`BarcodeVpn_​1.0.5_​arm64-v8a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_arm64-v8a.apk) | Most recent phones (64-bit) |
-| [`BarcodeVpn_​1.0.5_​armeabi-v7a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_armeabi-v7a.apk) | Older phones (32-bit) |
-| [`BarcodeVpn_​1.0.5_​universal.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_universal.apk) | Installing on any device |
+| [`BarcodeVpn_​1.0.6_​arm64-v8a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.6/BarcodeVpn_1.0.6_arm64-v8a.apk) | Most recent phones (64-bit) |
+| [`BarcodeVpn_​1.0.6_​armeabi-v7a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.6/BarcodeVpn_1.0.6_armeabi-v7a.apk) | Older phones (32-bit) |
+| [`BarcodeVpn_​1.0.6_​universal.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.6/BarcodeVpn_1.0.6_universal.apk) | Installing on any device |
 
 </div>
 
@@ -135,15 +135,15 @@ APK builds for version **1.0.5** are published under [Releases](https://github.c
 
 </div>
 
-فایل‌های نصب (APK) نسخه **1.0.5** در بخش [Releases](https://github.com/barcode-Tm/BarcodeVPN/releases/latest) قرار می‌گیرند. روی نام فایل بزنید تا دانلود مستقیم شروع شود:
+فایل‌های نصب (APK) نسخه **1.0.6** در بخش [Releases](https://github.com/barcode-Tm/BarcodeVPN/releases/latest) قرار می‌گیرند. روی نام فایل بزنید تا دانلود مستقیم شروع شود:
 
 <div align="center">
 
 | فایل | مناسب برای |
 | :---: | :---: |
-| [`BarcodeVpn_​1.0.5_​arm64-v8a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_arm64-v8a.apk) | اکثر گوشی‌های جدید (۶۴ بیتی) |
-| [`BarcodeVpn_​1.0.5_​armeabi-v7a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_armeabi-v7a.apk) | گوشی‌های قدیمی‌تر (۳۲ بیتی) |
-| [`BarcodeVpn_​1.0.5_​universal.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_universal.apk) | نصب روی همه دستگاه‌ها |
+| [`BarcodeVpn_​1.0.6_​arm64-v8a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.6/BarcodeVpn_1.0.6_arm64-v8a.apk) | اکثر گوشی‌های جدید (۶۴ بیتی) |
+| [`BarcodeVpn_​1.0.6_​armeabi-v7a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.6/BarcodeVpn_1.0.6_armeabi-v7a.apk) | گوشی‌های قدیمی‌تر (۳۲ بیتی) |
+| [`BarcodeVpn_​1.0.6_​universal.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.6/BarcodeVpn_1.0.6_universal.apk) | نصب روی همه دستگاه‌ها |
 
 </div>
 
@@ -204,15 +204,15 @@ APK builds for version **1.0.5** are published under [Releases](https://github.c
 
 </div>
 
-APK-сборки версии **1.0.5** публикуются в разделе [Releases](https://github.com/barcode-Tm/BarcodeVPN/releases/latest). Нажмите на имя файла, чтобы начать загрузку:
+APK-сборки версии **1.0.6** публикуются в разделе [Releases](https://github.com/barcode-Tm/BarcodeVPN/releases/latest). Нажмите на имя файла, чтобы начать загрузку:
 
 <div align="center">
 
 | Файл | Для чего |
 | :---: | :---: |
-| [`BarcodeVpn_​1.0.5_​arm64-v8a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_arm64-v8a.apk) | Новые телефоны (64-бит) |
-| [`BarcodeVpn_​1.0.5_​armeabi-v7a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_armeabi-v7a.apk) | Старые телефоны (32-бит) |
-| [`BarcodeVpn_​1.0.5_​universal.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_universal.apk) | Установка на любое устройство |
+| [`BarcodeVpn_​1.0.6_​arm64-v8a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.6/BarcodeVpn_1.0.6_arm64-v8a.apk) | Новые телефоны (64-бит) |
+| [`BarcodeVpn_​1.0.6_​armeabi-v7a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.6/BarcodeVpn_1.0.6_armeabi-v7a.apk) | Старые телефоны (32-бит) |
+| [`BarcodeVpn_​1.0.6_​universal.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.6/BarcodeVpn_1.0.6_universal.apk) | Установка на любое устройство |
 
 </div>
 
@@ -271,15 +271,15 @@ APK-сборки версии **1.0.5** публикуются в разделе
 
 </div>
 
-版本 **1.0.5** 的 APK 安装包发布于 [Releases](https://github.com/barcode-Tm/BarcodeVPN/releases/latest) 页面。点击文件名即可直接开始下载：
+版本 **1.0.6** 的 APK 安装包发布于 [Releases](https://github.com/barcode-Tm/BarcodeVPN/releases/latest) 页面。点击文件名即可直接开始下载：
 
 <div align="center">
 
 | 文件 | 适用设备 |
 | :---: | :---: |
-| [`BarcodeVpn_​1.0.5_​arm64-v8a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_arm64-v8a.apk) | 多数较新手机（64 位） |
-| [`BarcodeVpn_​1.0.5_​armeabi-v7a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_armeabi-v7a.apk) | 较旧手机（32 位） |
-| [`BarcodeVpn_​1.0.5_​universal.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.5/BarcodeVpn_1.0.5_universal.apk) | 适用于所有设备 |
+| [`BarcodeVpn_​1.0.6_​arm64-v8a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.6/BarcodeVpn_1.0.6_arm64-v8a.apk) | 多数较新手机（64 位） |
+| [`BarcodeVpn_​1.0.6_​armeabi-v7a.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.6/BarcodeVpn_1.0.6_armeabi-v7a.apk) | 较旧手机（32 位） |
+| [`BarcodeVpn_​1.0.6_​universal.apk`](https://github.com/barcode-Tm/BarcodeVPN/releases/download/v1.0.6/BarcodeVpn_1.0.6_universal.apk) | 适用于所有设备 |
 
 </div>
 
